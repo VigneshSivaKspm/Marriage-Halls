@@ -1,0 +1,43 @@
+/* Subtle Ornamental Dividers & Heritage Textures */
+.ornamental-rule {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ornamental-rule-line {
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(177, 138, 78, 0.55) 20%,
+    rgba(177, 138, 78, 0.55) 80%,
+    transparent 100%
+  );
+}
+
+.heritage-lattice-bg {
+  background-image: radial-gradient(rgba(177, 138, 78, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.burgundy-lattice-bg {
+  background-image: radial-gradient(rgba(232, 216, 183, 0.06) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.editorial-caption-line {
+  position: relative;
+  padding-left: 14px;
+}
+
+.editorial-caption-line::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.35em;
+  bottom: 0.35em;
+  width: 2px;
+  background-color: var(--color-antique-brass);
+}

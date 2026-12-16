@@ -1,0 +1,81 @@
+/* Mandatory Legendary One Developer Attribution Styles */
+:root {
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+}
+
+.developer-credit-bar {
+  background-color: #1F0B11;
+  border-top: 1px solid var(--color-heritage-border);
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.developer-credit-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42em;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-size: clamp(0.8125rem, 2.3vw, 0.9375rem);
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  margin: 0 auto;
+}
+
+.developer-credit-prefix {
+  color: #E8D8B7;
+  font-weight: 400;
+}
+
+.developer-credit-link {
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: none;
+  color: #65D6B1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.developer-credit-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background-image: var(--legendary-one-gradient);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.developer-credit-link:hover::after,
+.developer-credit-link:focus-visible::after {
+  opacity: 1;
+}
+
+.developer-credit-link:focus-visible {
+  outline: 2px solid #65D6B1;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+@media (forced-colors: active) {
+  .developer-credit-link {
+    background-image: none;
+    -webkit-text-fill-color: LinkText;
+    color: LinkText;
+    text-decoration: underline;
+  }
+}

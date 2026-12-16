@@ -1,0 +1,51 @@
+/* Controlled Motion & Reduced-Motion Support */
+@keyframes leoGentleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-reveal-step-1 {
+  animation: leoGentleReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-reveal-step-2 {
+  animation: leoGentleReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.hero-reveal-step-3 {
+  animation: leoGentleReveal 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
+}
+
+.venue-img-zoom {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .venue-img-zoom {
+  transform: scale(1.035);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

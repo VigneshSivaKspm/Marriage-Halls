@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "./styles/globals.css";
+@import "./styles/architectural-arches.css";
+@import "./styles/ornamental-details.css";
+@import "./styles/developer-credit.css";
+@import "./styles/animations.css";

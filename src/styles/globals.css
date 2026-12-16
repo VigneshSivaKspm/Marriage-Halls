@@ -1,0 +1,182 @@
+:root {
+  /* LEO Marriage Halls Canonical Colour System */
+  --color-ceremonial-maroon: #762C3B;
+  --color-deep-heritage-maroon: #51212D;
+  --color-royal-burgundy: #381720;
+  --color-pearl-ivory: #FBF8F1;
+  --color-pure-white: #FFFFFF;
+  --color-silk-cream: #F4EBDE;
+  --color-antique-brass: #B18A4E;
+  --color-deep-brass: #85622F;
+  --color-pale-champagne: #E8D8B7;
+  --color-heritage-jade: #45675B;
+  --color-deep-jade: #29493E;
+  --color-pale-jade: #E5EDE5;
+  --color-lotus-rose: #D6A5A9;
+  --color-deep-rose: #955A64;
+  --color-pale-rose: #F5E5E4;
+  --color-warm-sandstone: #D8C6AF;
+  --color-temple-stone: #B1A191;
+  --color-dark-walnut: #392F2B;
+  --color-muted-taupe: #71645D;
+  --color-ivory-border: #E2D9CC;
+  --color-heritage-border: #65404A;
+  --color-soft-gold-light: #F1E2C3;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Jost', system-ui, -apple-system, sans-serif;
+  --font-editorial: 'Italiana', 'Playfair Display', Georgia, serif;
+  --font-tamil-serif: 'Noto Serif Tamil', 'Playfair Display', serif;
+  --font-tamil-sans: 'Noto Sans Tamil', 'Jost', sans-serif;
+
+  /* Radii & Shadows */
+  --radius-btn: 4px;
+  --radius-panel: 8px;
+  --radius-dialog: 12px;
+  --radius-input: 6px;
+  --shadow-heritage: 0 18px 45px -16px rgba(57, 47, 43, 0.14);
+  --shadow-card: 0 10px 28px -12px rgba(56, 23, 32, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  color: var(--color-dark-walnut);
+  background-color: var(--color-pearl-ivory);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.95rem + 0.18vw, 1.125rem);
+  line-height: 1.65;
+  color: var(--color-dark-walnut);
+  background-color: var(--color-pearl-ivory);
+  overflow-x: clip;
+}
+
+/* Offset anchor targets for sticky header */
+section[id],
+div[id^='venue-'] {
+  scroll-margin-top: 96px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-tamil-serif {
+  font-family: var(--font-tamil-serif);
+  line-height: 1.75;
+}
+
+.font-tamil-sans {
+  font-family: var(--font-tamil-sans);
+  line-height: 1.75;
+}
+
+/* Responsive Type Scale */
+.text-hero-display {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 1.4rem + 4vw, 6.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.text-section-display {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 1.2rem + 2.5vw, 4.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+.text-secondary-display {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 1.15rem + 1.3vw, 2.85rem);
+  line-height: 1.18;
+}
+
+.text-venue-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 1.25rem + 1.3vw, 3.1rem);
+  line-height: 1.18;
+}
+
+.text-capacity-figure {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 1.5rem + 2vw, 4.25rem);
+  line-height: 1.05;
+}
+
+.text-rental-price {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 1.4rem + 1.4vw, 3.35rem);
+  line-height: 1.1;
+}
+
+/* Container & Section Spacing */
+.leo-container {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.125rem, 3.5vw, 4.5rem);
+  padding-right: clamp(1.125rem, 3.5vw, 4.5rem);
+}
+
+.leo-section-pad {
+  padding-top: clamp(3.75rem, 7vw, 8.25rem);
+  padding-bottom: clamp(3.75rem, 7vw, 8.25rem);
+}
+
+/* Accessible Skip Link */
+.skip-to-content {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 100;
+  background-color: var(--color-ceremonial-maroon);
+  color: var(--color-pearl-ivory);
+  padding: 12px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(56, 23, 32, 0.25);
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+  outline: 2px solid var(--color-antique-brass);
+  outline-offset: 2px;
+}
+
+/* Global Accessible Focus Ring */
+:focus-visible {
+  outline: 2px solid var(--color-antique-brass);
+  outline-offset: 3px;
+}
+
+/* Custom Subtle Scrollbars for internal panels */
+.leo-scroll-subtle::-webkit-scrollbar {
+  height: 7px;
+  width: 7px;
+}
+.leo-scroll-subtle::-webkit-scrollbar-track {
+  background: var(--color-silk-cream);
+}
+.leo-scroll-subtle::-webkit-scrollbar-thumb {
+  background: var(--color-warm-sandstone);
+  border-radius: 9999px;
+}
